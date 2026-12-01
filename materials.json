@@ -1,4 +1,15 @@
 {
   "title": "Chemie lernen - Klassen 7-12",
-  "items": []
+  "items": [
+    {
+      "id": "1796152041004",
+      "title": "EINSTIEG | Chemie - eine Naturwissenschaft",
+      "cat": "Chemie - eine Naturwissenschaft",
+      "desc": "",
+      "file": "dateien/Seiten 14-15.pdf",
+      "link": "",
+      "date": "2026-12-01",
+      "due": ""
+    }
+  ]
 }
